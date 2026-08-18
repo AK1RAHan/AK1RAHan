@@ -1,5 +1,9 @@
-<h1>Hallo Guys👋</h1>
-
+<h1 align="center">Hallo Guys👋</h1>
+<h3>Nama Ku <strong>Subhan Sihabudin</strong></h3>
+<h3>Aku adalah seorang Pelajar dengan jurusan Rekayasa Perangkat Lunak</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,23,28,34&height=150&section=header&text=AKIRAHan%20//%20PORTFOLIO&fontSize=35&animation=fadeIn&fontAlignY=38&fontColor=ffffff" />
+</p>
 
 
 
