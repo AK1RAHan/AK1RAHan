@@ -2,7 +2,7 @@
 <h3>Nama Ku <strong>Subhan Sihabudin</strong></h3>
 <h3>Aku adalah seorang Pelajar dengan jurusan Rekayasa Perangkat Lunak</h3>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,23,28,34&height=150&section=header&text=AKIRAHan%20//%20PORTFOLIO&fontSize=35&animation=fadeIn&fontAlignY=38&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,23,28,34&height=150&section=header&text=AKIRAHan%20//%20ItsME&fontSize=35&animation=fadeIn&fontAlignY=38&fontColor=ffffff" />
 </p>
 
 
@@ -13,5 +13,4 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
