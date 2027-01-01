@@ -1,4 +1,4 @@
-<h1 align="center">Hallo Guys👋</h1>
+<h1 align="center">Hallo GuSy👋</h1>
 <h3>Nama Ku <strong>Subhan Sihabudin</strong></h3>
 <h3>Aku adalah seorang Pelajar dengan jurusan Rekayasa Perangkat Lunak</h3>
 <p align="center">
@@ -6,7 +6,9 @@
 </p>
 
 
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME_KAMU&theme=tokyonight" />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
