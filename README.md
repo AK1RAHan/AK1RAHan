@@ -5,9 +5,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,23,28,34&height=150&section=header&text=AKIRAHan%20//%20ItsME&fontSize=35&animation=fadeIn&fontAlignY=38&fontColor=ffffff" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AK1RAHan&layout=compact&theme=tokyonight" />
+</p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME_KAMU&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=AK1RAHan&theme=tokyonight" />
 </p>
 
 <p>
